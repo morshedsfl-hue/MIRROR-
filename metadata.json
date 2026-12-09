@@ -1,0 +1,6 @@
+{
+  "name": "MirrorDesk — Phone to PC Screen Mirror & Control",
+  "description": "View your mobile screen on PC and control it in real time with mouse, keyboard, clipboard sync, WebRTC streaming, and USB/Wi-Fi ADB bridge.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": []
+}
